@@ -1,0 +1,10 @@
+streamlit
+pandas
+SQLAlchemy>=2.0
+pymysql
+reportlab
+passlib[bcrypt]
+openpyxl
+bcrypt
+toml
+pyyaml
